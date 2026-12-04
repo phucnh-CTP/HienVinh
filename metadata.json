@@ -1,0 +1,6 @@
+{
+  "name": "Cẩm Nang Thực Hành & Tư Vấn Thuế Hiển Vinh",
+  "description": "Nền tảng tra cứu pháp luật thuế, hướng dẫn thực hành kế toán, tính toán thuế chính xác bằng Deterministic Engine, tư vấn AI có kiểm soát và kết nối chuyên gia Call Center.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
